@@ -3,9 +3,22 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="favicon.ico" type="image/x-icon">
 
-<title>Salfa Services | Interim Finance & Management</title>
-<meta name="description" content="Interim finance manager, senior controller en financial governance voor organisaties in groei en verandering.">
+<title>Salfa Services | Interim finance manager en financial controller</title>
+<meta name="description" content="Interim finance management, financial control, planning &amp; control en financial governance voor organisaties in groei en verandering. Ruim tien jaar ervaring.">
+<link rel="canonical" href="https://www.salfaservices.nl/">
+
+<meta property="og:type" content="website">
+<meta property="og:locale" content="nl_NL">
+<meta property="og:site_name" content="Salfa Services">
+<meta property="og:title" content="Salfa Services | Interim finance manager en financial controller">
+<meta property="og:description" content="Grip op de afsluiting, de cijfers en de sturing. Hands-on, zelfstandig en met oog voor governance.">
+<meta property="og:url" content="https://www.salfaservices.nl/">
+<meta property="og:image" content="https://www.salfaservices.nl/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 
 <style>
 body{
@@ -13,9 +26,10 @@ font-family:Arial,Helvetica,sans-serif;
 margin:0;
 background:#f8fafc;
 color:#0f172a;
+line-height:1.55;
 }
 header{
-padding:40px;
+padding:56px 0 64px;
 background:linear-gradient(135deg,#0f172a,#1e293b);
 color:white;
 }
@@ -24,157 +38,272 @@ max-width:1100px;
 margin:auto;
 padding:40px 20px;
 }
-h1{font-size:42px;}
-.hero{
+header .container{padding-top:0;padding-bottom:0;}
+.brand{font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:#93c5fd;font-weight:bold;margin:0 0 28px;}
+h1{font-size:clamp(30px,4.4vw,46px);line-height:1.15;margin:0 0 18px;}
+.lead{font-size:19px;color:#cbd5e1;max-width:620px;margin:0 0 24px;}
+.hero-top{
 display:grid;
-grid-template-columns:1fr 1fr;
-gap:40px;
+grid-template-columns:1.25fr 1fr;
+gap:48px;
 align-items:center;
 }
+.availability{
+display:inline-flex;align-items:center;gap:10px;
+background:rgba(34,197,94,.12);border:1px solid rgba(34,197,94,.45);
+color:#bbf7d0;padding:7px 14px;border-radius:999px;font-size:14px;margin-bottom:22px;
+}
+.availability span{width:9px;height:9px;border-radius:50%;background:#22c55e;display:inline-block;}
+.actions{display:flex;flex-wrap:wrap;gap:12px;}
+.button{
+display:inline-block;
+padding:12px 20px;
+background:#2563eb;
+color:white;
+text-decoration:none;
+border-radius:8px;
+font-weight:bold;
+}
+.button.secondary{background:transparent;border:1px solid #64748b;color:white;}
+.button.light{background:white;color:#0f172a;}
+.visual{width:100%;height:auto;display:block;}
+
+.facts{
+display:grid;grid-template-columns:repeat(4,1fr);gap:16px;
+margin-top:-40px;position:relative;
+}
+.fact{background:white;border-radius:12px;padding:20px;box-shadow:0 10px 30px rgba(0,0,0,0.06);}
+.fact strong{display:block;font-size:22px;color:#1d4ed8;margin-bottom:4px;}
+.fact p{margin:0;font-size:14px;color:#475569;}
+
 .card{
 background:white;
 padding:25px;
 border-radius:12px;
 box-shadow:0 10px 30px rgba(0,0,0,0.05);
 }
+.card h3{margin-top:0;}
+.card ul{padding-left:18px;margin:10px 0 0;color:#334155;}
+.card li{margin-bottom:6px;}
 .grid{
 display:grid;
-grid-template-columns:repeat(3,1fr);
+grid-template-columns:repeat(2,1fr);
 gap:20px;
 }
+.card.wide{grid-column:1 / -1;}
+.when{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;}
+.when div{background:white;border-left:4px solid #2563eb;border-radius:8px;padding:16px 18px;box-shadow:0 6px 20px rgba(0,0,0,0.04);}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
+.section-intro{color:#475569;max-width:720px;margin-top:-6px;}
+.tag{display:inline-block;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:#1d4ed8;font-weight:bold;margin-bottom:8px;}
+
+.about{display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:start;}
+.about p{margin-top:0;}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px;}
+.tools span{background:#eff6ff;color:#1e3a8a;border:1px solid #dbeafe;padding:5px 10px;border-radius:6px;font-size:14px;}
+.contact dt{font-weight:bold;margin-top:12px;}
+.contact dt:first-child{margin-top:0;}
+.contact dd{margin:2px 0 0;}
+.contact a{color:#1d4ed8;}
+
 .cta{
 background:#0f172a;
 color:white;
 padding:40px;
 border-radius:16px;
-margin-top:40px;
 text-align:center;
 }
-.button{
-display:inline-block;
-margin-top:15px;
-padding:12px 20px;
-background:#2563eb;
-color:white;
-text-decoration:none;
-border-radius:8px;
-}
+.cta .actions{justify-content:center;margin-top:18px;}
 footer{
 text-align:center;
 padding:40px;
 color:#64748b;
 }
 @media(max-width:900px){
-.hero{grid-template-columns:1fr;}
-.grid{grid-template-columns:1fr;}
+.hero-top,.about{grid-template-columns:1fr;}
+.visual{max-width:460px;}
+.grid,.grid3,.when{grid-template-columns:1fr;}
+.facts{grid-template-columns:repeat(2,1fr);}
 }
+@media(max-width:600px){.visual{display:none;}header{padding:40px 0 64px;}.fact{padding:16px;}.fact strong{font-size:18px;}.fact p{font-size:13px;}}
 
 footer{border-top:1px solid #e2e8f0;line-height:1.6;}
-@media print{header{background:white!important;color:#0f172a!important;padding:0;}header .container{padding:0;}header a,footer nav{display:none!important;}.legal{max-width:none;padding:0;}.legal .card{padding:0;box-shadow:none;}body{background:white;}h2{break-after:avoid;}footer{padding:12px 0;}a{color:inherit!important;}}
 footer nav{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 24px;margin:12px 0;}
 footer a,.legal a{color:#1d4ed8;text-decoration:underline;text-underline-offset:3px;}
 a:focus-visible{outline:3px solid #2563eb;outline-offset:4px;}
-.legal{max-width:820px;margin:auto;padding:40px 20px;line-height:1.65;}
-.legal h2{font-size:23px;margin-top:30px;}
-.legal h1{font-size:clamp(28px,5vw,42px);line-height:1.2;}
-.legal li{margin-bottom:8px;}
-.legal .draft{border:1px solid #eab308;background:#fefce8;color:#713f12;padding:14px 18px;border-radius:8px;}
-.legal .card{padding:clamp(18px,4vw,36px);}
-.legal table{width:100%;border-collapse:collapse;font-size:15px;}
-.legal th,.legal td{text-align:left;vertical-align:top;padding:10px;border-bottom:1px solid #e2e8f0;overflow-wrap:anywhere;}
-.legal .table-wrap{overflow-x:auto;}
 </style>
-<link rel="icon" href="favicon.ico" type="image/x-icon">
 </head>
 
 <body>
 
 <header>
 <div class="container">
-<h1>Salfa Services</h1>
-<p>Interim Finance | Planning & Control | Financial Governance</p>
+<p class="brand">Salfa Services</p>
+<div class="hero-top">
+<div>
+<h1>Interim finance manager en financial controller</h1>
+<p class="lead">Voor organisaties in groei of verandering die grip willen op de afsluiting, de cijfers en de financiële sturing. Hands-on, zelfstandig en met oog voor governance.</p>
+<div class="actions">
+<a class="button" href="mailto:info@salfaservices.nl?subject=Kennismakingsafspraak">Plan een kennismaking</a>
+<a class="button secondary" href="tel:+31614289699">Bel 06 1428 9699</a>
+</div>
+</div>
+
+<svg class="visual" viewBox="0 0 440 320" role="img" aria-label="Illustratie van een financieel dashboard">
+<defs>
+<linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b82f6" stop-opacity=".45"/><stop offset="1" stop-color="#3b82f6" stop-opacity="0"/></linearGradient>
+</defs>
+<rect x="10" y="10" width="420" height="300" rx="18" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".14"/>
+<rect x="34" y="34" width="110" height="10" rx="5" fill="#93c5fd" fill-opacity=".7"/>
+<rect x="34" y="52" width="70" height="8" rx="4" fill="#ffffff" fill-opacity=".25"/>
+<g fill="#ffffff" fill-opacity=".08">
+<rect x="34" y="80" width="116" height="56" rx="10"/><rect x="162" y="80" width="116" height="56" rx="10"/><rect x="290" y="80" width="116" height="56" rx="10"/>
+</g>
+<rect x="48" y="96" width="50" height="7" rx="3.5" fill="#ffffff" fill-opacity=".3"/><rect x="48" y="111" width="74" height="12" rx="6" fill="#ffffff" fill-opacity=".75"/>
+<rect x="176" y="96" width="50" height="7" rx="3.5" fill="#ffffff" fill-opacity=".3"/><rect x="176" y="111" width="64" height="12" rx="6" fill="#22c55e" fill-opacity=".85"/>
+<rect x="304" y="96" width="50" height="7" rx="3.5" fill="#ffffff" fill-opacity=".3"/><rect x="304" y="111" width="80" height="12" rx="6" fill="#ffffff" fill-opacity=".75"/>
+<g stroke="#ffffff" stroke-opacity=".08"><line x1="34" y1="180" x2="406" y2="180"/><line x1="34" y1="220" x2="406" y2="220"/><line x1="34" y1="260" x2="406" y2="260"/></g>
+<path d="M34 262 L86 246 L138 252 L190 222 L242 228 L294 196 L346 188 L406 162 L406 286 L34 286 Z" fill="url(#area)"/>
+<path d="M34 262 L86 246 L138 252 L190 222 L242 228 L294 196 L346 188 L406 162" fill="none" stroke="#60a5fa" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M34 250 L86 244 L138 236 L190 230 L242 220 L294 212 L346 202 L406 192" fill="none" stroke="#ffffff" stroke-opacity=".35" stroke-width="2" stroke-dasharray="6 6"/>
+<circle cx="406" cy="162" r="6" fill="#60a5fa" stroke="#0f172a" stroke-width="3"/>
+</svg>
+</div>
 </div>
 </header>
 
-<section class="container hero">
-<div>
-<h2>Financiële rust en duidelijke sturing</h2>
-<p>
-Salfa Services ondersteunt organisaties waar groei, verandering of complexiteit vraagt om overzicht en besluitkracht.
-</p>
-
-<a class="button" href="mailto:info@salfaservices.nl?subject=Kennismakingsafspraak">Maak een afspraak</a>
+<div class="container" style="padding-top:0;padding-bottom:0;">
+<div class="facts">
+<div class="fact"><strong>10+ jaar</strong><p>ervaring in finance, control en bedrijfsvoering</p></div>
+<div class="fact"><strong>MSc</strong><p>Accountancy, Tilburg University</p></div>
+<div class="fact"><strong>Profit &amp; non-profit</strong><p>leisure, productie en bouw, maatschappelijk en onderwijs</p></div>
+<div class="fact"><strong>Toezicht</strong><p>voorzitter Raad van Toezicht en commissaris</p></div>
+</div>
 </div>
 
-<div class="card">
-<strong>Werkgebied</strong>
-<p>Zuid-Holland, Utrecht en Noord-Brabant</p>
-
-<strong>Email</strong>
-<p>info@salfaservices.nl</p>
-
-<strong>LinkedIn</strong><br>
-<a class="button" href="https://www.linkedin.com/in/zakaria-chiadmi-3231b117" target="_blank" rel="noopener noreferrer">
-Bekijk LinkedIn profiel
-</a>
+<section class="container">
+<h2>Wanneer schakelt u Salfa Services in?</h2>
+<div class="when">
+<div>Bij tijdelijke uitval of vertrek van een finance manager of controller</div>
+<div>Wanneer maand- en jaarafsluitingen onder druk staan</div>
+<div>Bij groei, reorganisatie of professionalisering van de financefunctie</div>
+<div>Wanneer managementrapportages onvoldoende inzicht bieden</div>
+<div>Bij behoefte aan sterkere interne beheersing en financial governance</div>
+<div>Wanneer tijdelijk senior financiële expertise of leidinggevende capaciteit nodig is</div>
 </div>
 </section>
 
 <section class="container">
 <h2>Diensten</h2>
-
+<p class="section-intro">Salfa Services stapt in waar finance tijdelijk extra senioriteit, structuur of snelheid nodig heeft, en laat het team en de processen sterker achter dan ze werden aangetroffen.</p>
 <div class="grid">
 <div class="card">
+<span class="tag">Leiding</span>
+<h3>Interim finance management</h3>
+<p>Tijdelijke aansturing van de financiële functie, met continuïteit voor de organisatie.</p>
+<ul>
+<li>Leidinggeven aan het finance-team en teamontwikkeling</li>
+<li>Sparringpartner voor directie en management</li>
+<li>Overdracht aan een vaste opvolger</li>
+</ul>
+</div>
+<div class="card">
+<span class="tag">Afsluiting</span>
+<h3>Financial control</h3>
+<p>Een betrouwbare en tijdige afsluiting, van grootboek tot rapportage.</p>
+<ul>
+<li>Maand-, kwartaal- en jaarafsluiting en balansbewaking</li>
+<li>Afsluitproces verbeteren, aanscherpen en vereenvoudigen</li>
+<li>Jaarrekeningtraject en voorbereiding en begeleiding van de accountantscontrole</li>
+</ul>
+</div>
+<div class="card">
+<span class="tag">Sturing</span>
+<h3>Planning &amp; control</h3>
+<p>Cijfers waar management en bestuur echt op kunnen sturen.</p>
+<ul>
+<li>Begrotingscyclus, forecasting en liquiditeitsplanning</li>
+<li>Managementrapportages en dashboards in Power BI en LucaNet</li>
+<li>Inrichting van een PDCA-cyclus voor financiële sturing</li>
+</ul>
+</div>
+<div class="card">
+<span class="tag">Beheersing</span>
+<h3>Financial governance en AO/IB</h3>
+<p>Heldere processen, rollen en verantwoordelijkheden.</p>
+<ul>
+<li>Administratieve organisatie en interne beheersing inrichten</li>
+<li>Risicobeheersing, MVA-register en fiscale compliance</li>
+<li>Verantwoording aan bestuur, RvC of Raad van Toezicht</li>
+</ul>
+</div>
+<div class="card wide">
+<span class="tag">Analyse</span>
 <h3>Finance Quick Scan</h3>
-<p>Direct inzicht in sturing, processen en verantwoordelijkheden.</p>
-</div>
-
-<div class="card">
-<h3>Interim Finance Manager</h3>
-<p>Tijdelijke aansturing en structuur binnen finance.</p>
-</div>
-
-<div class="card">
-<h3>Planning & Control</h3>
-<p>Heldere rapportages die besluitvorming ondersteunen.</p>
-</div>
-
-<div class="card">
-<h3>Financial Governance</h3>
-<p>Duidelijke rollen, verantwoordelijkheden en structuur.</p>
-</div>
-
-<div class="card">
-<h3>Transitie & Groei</h3>
-<p>Ondersteuning bij verandering en opschaling.</p>
-</div>
-
-<div class="card">
-<h3>Tijdelijke versterking</h3>
-<p>Senior finance capaciteit wanneer nodig.</p>
+<p>Een compacte analyse van uw financiële functie: afsluitproces, rapportage, interne beheersing en bezetting van het team. U ontvangt een concreet verbeterplan met duidelijke prioriteiten.</p>
 </div>
 </div>
 </section>
 
 <section class="container">
+<h2>Ervaring</h2>
+<p class="section-intro">De ervaring achter Salfa Services, in een selectie.</p>
+<div class="grid3">
+<div class="card">
+<span class="tag">Leisure</span>
+<h3>Internationale leisure-organisatie</h3>
+<p>Coördinatie van de maandafsluiting en aansturing van het GL-team, met als opdracht het afsluitproces te verbeteren en te vereenvoudigen.</p>
+</div>
+<div class="card">
+<span class="tag">Productie en bouw</span>
+<h3>Snelgroeiende timmerfabriek</h3>
+<p>Opbouw van de financial-controlfunctie tijdens de groeifase: begrotingscyclus, liquiditeitsplanning, AO/IB en het jaarrekeningtraject.</p>
+</div>
+<div class="card">
+<span class="tag">Maatschappelijk</span>
+<h3>Interim directeur-bestuurder (±30 fte)</h3>
+<p>Eindverantwoordelijkheid voor organisatie en bedrijfsvoering, inclusief financiële sturing en subsidieverantwoording.</p>
+</div>
+</div>
+</section>
+
+<section class="container">
+<div class="about">
+<div>
 <h2>Over Salfa Services</h2>
-<p>
-Financiële problemen ontstaan zelden door een gebrek aan cijfers, maar door gebrek aan overzicht en samenhang.</p>
-<p>Salfa Services helpt organisaties om financiële sturing weer een krachtig instrument te maken. Met duidelijke structuren, heldere verantwoordelijkheden en praktische samenwerking met management en bestuur.
-</p>
+<p>Salfa Services B.V. is gespecialiseerd in interim finance management, financial control en financial governance. Salfa Services werkt voor organisaties in zowel de private als de maatschappelijke sector.</p>
+<p>Salfa Services brengt ruim tien jaar ervaring in financiële sturing, control en bedrijfsvoering mee, op operationeel, management- en bestuurlijk niveau, met een academische achtergrond in accountancy (MSc, Tilburg University).</p>
+<p>Daarnaast is er ervaring in bestuur en toezicht: als voorzitter van de Raad van Toezicht van een onderwijsorganisatie in het voortgezet onderwijs, als commissaris bij een Rotterdamse energieorganisatie en eerder als interim directeur-bestuurder. Deze ervaring wordt ondersteund door certificering als toezichthouder en de Leergang Voorzitterschap (NVTOI). Daardoor zijn beide kanten van de tafel bekend: wat de organisatie nodig heeft en wat bestuur en toezicht willen zien.</p>
+<p>De aanpak is hands-on: meedraaien in de dagelijkse praktijk en tegelijk kijken hoe processen eenvoudiger en beter beheerst kunnen worden.</p>
+<strong>Systemen</strong>
+<div class="tools"><span>Exact Online &amp; Globe</span><span>Power BI</span><span>LucaNet</span><span>AFAS (basis)</span><span>Excel</span></div>
+</div>
+<div class="card">
+<h3>Contact</h3>
+<dl class="contact">
+<dt>Telefoon</dt><dd><a href="tel:+31614289699">06 1428 9699</a></dd>
+<dt>E-mail</dt><dd><a href="mailto:info@salfaservices.nl">info@salfaservices.nl</a></dd>
+<dt>Werkgebied</dt><dd>Zuid-Holland, Utrecht en Noord-Brabant, op locatie en op afstand</dd>
+<dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/zakaria-chiadmi-3231b117" target="_blank" rel="noopener noreferrer">Bekijk het LinkedIn-profiel</a></dd>
+</dl>
+</div>
+</div>
 </section>
 
 <section class="container">
 <div class="cta">
 <h2>Op zoek naar tijdelijke financiële versterking?</h2>
 <p>Neem vrijblijvend contact op voor een kennismaking. Afspraken vinden in overleg plaats, op locatie bij uw organisatie of online.</p>
-<a class="button" href="mailto:info@salfaservices.nl?subject=Kennismakingsafspraak">Neem contact op voor een afspraak</a>
+<div class="actions">
+<a class="button" href="mailto:info@salfaservices.nl?subject=Kennismakingsafspraak">Plan een kennismaking</a>
+<a class="button light" href="tel:+31614289699">Bel 06 1428 9699</a>
+</div>
 </div>
 </section>
 
 <footer>
 <p>© Salfa Services B.V. · Statutaire zetel: Rotterdam · KvK 42004090 · Btw-id NL869240675B01</p>
-<p>Werkzaam op locatie bij opdrachtgevers en op afstand. Neem contact op voor een afspraak.</p>
+<p>Werkzaam op locatie bij opdrachtgevers en op afstand.</p>
 <p>E-mail: <a href="mailto:info@salfaservices.nl">info@salfaservices.nl</a> · Telefoon: <a href="tel:+31614289699">06 1428 9699</a></p>
 <nav aria-label="Juridische informatie">
 <a href="index.html">Home</a>
