@@ -68,7 +68,23 @@ color:#64748b;
 .hero{grid-template-columns:1fr;}
 .grid{grid-template-columns:1fr;}
 }
+
+footer{border-top:1px solid #e2e8f0;line-height:1.6;}
+@media print{header{background:white!important;color:#0f172a!important;padding:0;}header .container{padding:0;}header a,footer nav{display:none!important;}.legal{max-width:none;padding:0;}.legal .card{padding:0;box-shadow:none;}body{background:white;}h2{break-after:avoid;}footer{padding:12px 0;}a{color:inherit!important;}}
+footer nav{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 24px;margin:12px 0;}
+footer a,.legal a{color:#1d4ed8;text-decoration:underline;text-underline-offset:3px;}
+a:focus-visible{outline:3px solid #2563eb;outline-offset:4px;}
+.legal{max-width:820px;margin:auto;padding:40px 20px;line-height:1.65;}
+.legal h2{font-size:23px;margin-top:30px;}
+.legal h1{font-size:clamp(28px,5vw,42px);line-height:1.2;}
+.legal li{margin-bottom:8px;}
+.legal .draft{border:1px solid #eab308;background:#fefce8;color:#713f12;padding:14px 18px;border-radius:8px;}
+.legal .card{padding:clamp(18px,4vw,36px);}
+.legal table{width:100%;border-collapse:collapse;font-size:15px;}
+.legal th,.legal td{text-align:left;vertical-align:top;padding:10px;border-bottom:1px solid #e2e8f0;overflow-wrap:anywhere;}
+.legal .table-wrap{overflow-x:auto;}
 </style>
+<link rel="icon" href="favicon.ico" type="image/x-icon">
 </head>
 
 <body>
@@ -87,7 +103,7 @@ color:#64748b;
 Salfa Services ondersteunt organisaties waar groei, verandering of complexiteit vraagt om overzicht en besluitkracht.
 </p>
 
-<a class="button" href="mailto:info@salfaservices.nl">Neem contact op</a>
+<a class="button" href="mailto:info@salfaservices.nl?subject=Kennismakingsafspraak">Maak een afspraak</a>
 </div>
 
 <div class="card">
@@ -98,7 +114,7 @@ Salfa Services ondersteunt organisaties waar groei, verandering of complexiteit 
 <p>info@salfaservices.nl</p>
 
 <strong>LinkedIn</strong><br>
-<a class="button" href="https://www.linkedin.com/in/zakaria-chiadmi-3231b117" target="_blank">
+<a class="button" href="https://www.linkedin.com/in/zakaria-chiadmi-3231b117" target="_blank" rel="noopener noreferrer">
 Bekijk LinkedIn profiel
 </a>
 </div>
@@ -143,22 +159,29 @@ Bekijk LinkedIn profiel
 <section class="container">
 <h2>Over Salfa Services</h2>
 <p>
-Financiële problemen ontstaan zelden door een gebrek aan cijfers, maar door gebrek aan overzicht en samenhang.
-
-Salfa Services helpt organisaties om financiële sturing weer een krachtig instrument te maken. Met duidelijke structuren, heldere verantwoordelijkheden en praktische samenwerking met management en bestuur.
+Financiële problemen ontstaan zelden door een gebrek aan cijfers, maar door gebrek aan overzicht en samenhang.</p>
+<p>Salfa Services helpt organisaties om financiële sturing weer een krachtig instrument te maken. Met duidelijke structuren, heldere verantwoordelijkheden en praktische samenwerking met management en bestuur.
 </p>
 </section>
 
 <section class="container">
 <div class="cta">
 <h2>Op zoek naar tijdelijke financiële versterking?</h2>
-<p>Neem vrijblijvend contact op.</p>
-<a class="button" href="mailto:info@salfaservices.nl">Stuur een bericht</a>
+<p>Neem vrijblijvend contact op voor een kennismaking. Afspraken vinden in overleg plaats, op locatie bij uw organisatie of online.</p>
+<a class="button" href="mailto:info@salfaservices.nl?subject=Kennismakingsafspraak">Neem contact op voor een afspraak</a>
 </div>
 </section>
 
 <footer>
-© Salfa Services
+<p>© Salfa Services B.V. · Statutaire zetel: Rotterdam · KvK 42004090 · Btw-id NL869240675B01</p>
+<p>Werkzaam op locatie bij opdrachtgevers en op afstand. Neem contact op voor een afspraak.</p>
+<p>E-mail: <a href="mailto:info@salfaservices.nl">info@salfaservices.nl</a> · Telefoon: <a href="tel:+31614289699">06 1428 9699</a></p>
+<nav aria-label="Juridische informatie">
+<a href="index.html">Home</a>
+<a href="privacyverklaring.html">Privacyverklaring</a>
+<a href="cookiebeleid.html">Cookiebeleid</a>
+<a href="algemene-voorwaarden.html">Algemene voorwaarden</a>
+</nav>
 </footer>
 
 </body>
